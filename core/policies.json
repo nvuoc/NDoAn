@@ -1,0 +1,14 @@
+{
+  "version": "2026-12-12.1",
+  "source": "Quy định mô phỏng phục vụ đồ án",
+  "documents": [
+    ["P01", "Thông tin đặt xe", "cần cung cấp thông tin gì, yêu cầu, thủ tục, cần khai báo gì", "Cần điểm đón, điểm đến và loại xe. Mặc định đi ngay nếu khách không hẹn giờ.", "service.py"],
+    ["P02", "Sức chứa", "số hành khách tối đa, chở được mấy người", "Xe 4 chỗ nhận tối đa {small} khách. Xe 7 chỗ nhận tối đa {large} khách.", "advice.py"],
+    ["P03", "Đặt trước", "hẹn giờ, đặt lịch, chưa rõ giờ, đổi giờ", "Khách có thể hẹn giờ hoặc đổi về đi ngay. Nếu giờ hẹn chưa rõ, trợ lý hỏi thêm. Giờ hẹn phải còn ở tương lai khi chốt.", "pickup_time.py"],
+    ["P04", "Xác nhận địa điểm", "chọn điểm, xác nhận từng điểm, gợi ý, đề xuất địa chỉ", "Trợ lý đưa từng đề xuất một và xin xác nhận riêng điểm đón và điểm đến.", "service.py"],
+    ["P05", "Giữ mô tả", "không biết địa chỉ chính xác, gần đúng, không tìm thấy vị trí, mốc", "Khi chưa xác định được địa điểm chính xác, trợ lý có thể giữ mô tả hoặc vị trí gần đúng nếu khách đồng ý rõ ràng.", "service.py"],
+    ["P06", "Sửa yêu cầu", "thay đổi thông tin, đổi điểm, sửa địa chỉ, đổi loại xe, sửa trước khi chốt", "Trước khi chốt, khách có thể sửa địa điểm, loại xe hoặc giờ đón. Trợ lý đọc lại tóm tắt đã sửa để khách xác nhận.", "service.py"],
+    ["P07", "Mã cuốc", "bao giờ cấp mã, nhận mã, lưu thành công, nghe hết tóm tắt, chốt cuốc", "Trong phiên thoại, khách nghe hết tóm tắt rồi xác nhận tạo cuốc. Mã cuốc được cấp khi lưu thành công. Khách có thể yêu cầu đọc lại mã.", "store.py"],
+    ["P08", "Hủy cuốc", "hủy yêu cầu, hủy chuyến, lịch sử, bản nháp, biên nhận", "Hủy bản nháp hoặc cuốc đã có mã đều cần xác nhận. Hệ thống giữ biên nhận và trạng thái của cuốc đã hủy.", "store.py"]
+  ]
+}

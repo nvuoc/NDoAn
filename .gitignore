@@ -1,0 +1,52 @@
+# Cấu hình cá nhân và khóa truy cập
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Python, công cụ phát triển và hệ điều hành
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Môi trường chạy và trọng số mô hình
+/runtime/
+/models/
+*.gguf
+*.onnx
+
+# Dữ liệu người dùng, bản ghi hội thoại và tệp sinh ra khi chạy
+/data/
+/diagnostics-demo/
+logs/
+edge-profile/
+reports/
+reports_public/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.wav
+*.log
+*.jsonl
+*.csv
+session_summary.json
+system_info.json
+
+# Tài liệu tốt nghiệp và tệp làm slide
+/.slide-work/
+/Bao ve do an/
+*.pptx
+*.docx
+*.pdf
+*.mp4

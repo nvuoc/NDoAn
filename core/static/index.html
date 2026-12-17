@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6ef">
+  <title>Đặt xe</title>
+  <link rel="stylesheet" href="/static/booking.css?v=7">
+  <script type="module" src="/static/booking.js?v=8"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Đặt xe <strong>Việt Nam</strong></span></div>
+    <div class="controls"><span class="connection" id="connection" role="status" data-online="false">Đang kết nối</span>
+      <button id="mic-toggle" type="button" aria-pressed="false">Mở mic</button>
+      <button id="fullscreen" type="button" aria-pressed="false">Toàn màn hình</button></div>
+  </header>
+  <main class="workspace">
+    <section class="panel" aria-label="Hội thoại đặt xe">
+      <div class="panel-main">
+        <h1>Cuộc trò chuyện</h1>
+        <div class="guest" id="guest" hidden><span class="assistant-label">Bạn</span><p id="guest-text"></p></div>
+        <div class="assistant" aria-live="polite">
+          <div class="assistant-label"><span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Trợ lý đặt xe</div>
+          <p id="question">Bạn muốn đón ở đâu?</p>
+          <small id="interrupted" hidden>Đã ngắt lời</small>
+          <p id="message" class="notice" hidden></p>
+        </div>
+        <section id="candidates" class="candidates" aria-label="Lựa chọn địa điểm" hidden></section>
+        <div id="receipt" class="receipt" hidden><span>Mã cuốc</span><strong id="receipt-code"></strong></div>
+      </div>
+      <div><button id="mark-issue" type="button" disabled>Đánh dấu lượt có lỗi</button>
+        <small id="mark-status" role="status"></small>
+        <small id="record-status" hidden>● Đang lưu âm thanh trên máy</small></div>
+      <p id="mic-status" class="mic-status" role="status">Chạm vào trang hoặc nhấn Enter một lần để mở mic.</p>
+    </section>
+    <div class="journey">
+      <section class="journey-details" aria-label="Thông tin cuốc">
+        <ol class="route" aria-label="Địa điểm, xe và giờ đón">
+          <li class="route-row"><span class="point-icon pickup" aria-hidden="true"></span><div><span class="item-label">Điểm đón</span><strong id="pickup-value">Chưa chọn</strong><small id="pickup-quality" class="location-quality" hidden></small></div></li>
+          <li class="route-row"><span class="point-icon dropoff" aria-hidden="true"></span><div><span class="item-label">Điểm đến</span><strong id="dropoff-value">Chưa chọn</strong><small id="dropoff-quality" class="location-quality" hidden></small></div></li>
+          <li class="route-row"><span class="seat-icon" aria-hidden="true">▰</span><div><span class="item-label">Loại xe</span><strong id="vehicle-value">Chưa chọn</strong></div></li>
+          <li class="route-row"><span class="seat-icon" aria-hidden="true">◷</span><div><span class="item-label">Giờ đón</span><strong id="pickup-time">Đi ngay</strong></div></li>
+        </ol>
+        <section id="route-summary" class="route-summary" aria-label="Lộ trình VietMap" aria-live="polite" hidden>
+          <h2>Lộ trình VietMap</h2>
+          <strong id="route-info"></strong>
+          <p id="fare" hidden></p>
+          <p id="route-note" hidden></p>
+        </section>
+      </section>
+    <section class="map-panel" aria-label="Bản đồ và lựa chọn loại xe">
+      <div id="map" class="map"></div>
+      <div id="map-placeholder" class="map-placeholder">
+        <div class="map-legend"><span class="location-symbol" aria-hidden="true"></span><strong>Bản đồ đặt xe</strong><p id="map-status">Đang tải bản đồ VietMap…</p></div>
+      </div>
+      <div class="map-header"><span class="map-layer" aria-hidden="true">⌖</span><span id="map-label">Địa điểm đặt xe · Việt Nam</span></div>
+      <a class="map-credit" href="https://maps.vietmap.vn/" target="_blank" rel="noopener noreferrer">VietMap</a>
+      <section class="vehicle-picker" id="vehicles" aria-label="Chọn loại xe" hidden>
+        <h2>Loại xe có sẵn</h2>
+        <div class="vehicle-options">
+          <div class="vehicle"><span class="car car-four" aria-hidden="true"></span><strong>Xe 4 chỗ</strong></div>
+          <div class="vehicle"><span class="car car-seven" aria-hidden="true"></span><strong>Xe 7 chỗ</strong></div>
+        </div>
+      </section>
+
+    </section>
+    </div>
+  </main>
+</body>
+</html>
